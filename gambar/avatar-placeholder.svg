@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-label="Developer avatar placeholder">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0a1120"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#sky)"/>
+  <circle cx="52" cy="64" r="1.8" fill="#e2e8f0" opacity="0.8"/>
+  <circle cx="264" cy="76" r="1.5" fill="#38bdf8" opacity="0.9"/>
+  <circle cx="240" cy="240" r="1.5" fill="#e2e8f0" opacity="0.6"/>
+  <circle cx="72" cy="230" r="1.4" fill="#38bdf8" opacity="0.7"/>
+  <circle cx="160" cy="122" r="46" fill="none" stroke="url(#accent)" stroke-width="5"/>
+  <path d="M84 268 C84 214 118 188 160 188 C202 188 236 214 236 268" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <text x="160" y="132" fill="#f8fafc" font-family="sans-serif" font-size="30" font-weight="700" text-anchor="middle">FP</text>
+</svg>
